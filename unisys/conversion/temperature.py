@@ -1,4 +1,5 @@
-from ..._logger import log
+from .._logger import log
+
 
 def convert_temp(
     t: float, te_sym1: str,
