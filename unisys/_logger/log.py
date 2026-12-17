@@ -8,6 +8,7 @@ This is what powers SciMatic's friendly error system. It uses yet another standa
 """
 
 logger = logging.getLogger(__name__)
+logger.setLevel(logging.INFO)
 
 handler = logging.StreamHandler()
 handler.setFormatter(logging.Formatter(
